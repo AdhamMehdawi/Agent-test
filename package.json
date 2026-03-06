@@ -1,0 +1,21 @@
+{
+  "name": "product-sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for SaaS product management - features, plans, and subscriptions",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint 'src/**/*.ts'"
+  },
+  "keywords": ["sdk", "saas", "product", "subscriptions", "plans"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  }
+}
